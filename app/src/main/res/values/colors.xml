@@ -1,5 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
+    <!-- Warna bawaan theme -->
     <color name="purple_200">#FFBB86FC</color>
     <color name="purple_500">#FF6200EE</color>
     <color name="purple_700">#FF3700B3</color>
@@ -7,4 +8,12 @@
     <color name="teal_700">#FF018786</color>
     <color name="black">#FF000000</color>
     <color name="white">#FFFFFFFF</color>
+
+    <!-- Warna aplikasi SportBookingApp -->
+    <color name="primary_green">#0A8754</color>
+    <color name="soft_green_bg">#E7F4EE</color>
+    <color name="text_dark">#1A1C1E</color>
+    <color name="text_gray">#6B7280</color>
+    <color name="border_gray">#E5E7EB</color>
+    <color name="star_yellow">#F59E0B</color>
 </resources>
